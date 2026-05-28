@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+*.md
+terraform/
+.github/
+screenshots/
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
